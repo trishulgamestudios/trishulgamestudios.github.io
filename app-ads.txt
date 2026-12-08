@@ -1,3 +1,4 @@
 OWNERDOMAIN=trishulgamestudios.github.io
 google.com, pub-9858854864777343, DIRECT, f08c47fec0942fa0
 ironsrc.com, 685749, DIRECT
+unity.com, 113119257, DIRECT, 96cabb5fbdde37a7
